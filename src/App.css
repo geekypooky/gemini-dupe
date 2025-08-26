@@ -1,0 +1,6 @@
+.app-container {
+  display: flex;        /* sidebar + mainbar side by side */
+  height: 100vh;        /* full viewport height */
+  width: 100vw;
+  overflow: hidden;
+}

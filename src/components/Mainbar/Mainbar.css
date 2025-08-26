@@ -1,0 +1,160 @@
+
+
+/* Main container */
+.main {
+  flex: 1;
+  padding: 30px 40px;
+  background: linear-gradient(180deg, #120000 0%, #1f0a0a 100%);
+  color: #780707;
+  font-family: 'Cinzel', serif;
+  min-height: 100vh;
+  overflow-y: auto;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  color: #9f0000;
+  text-shadow: 0 0 8px #900404, 0 0 16px rgba(255, 68, 54, 0.6);
+}
+
+.pfp {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  border: 2px solid #b83636;
+  box-shadow: 0 0 12px rgba(108, 5, 5, 0.7);
+  object-fit: cover;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pfp:hover {
+  transform: scale(1.15);
+  box-shadow: 0 0 20px rgba(68, 7, 2, 0.9);
+}
+
+/* Greeting Section */
+.greet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 40px 0;
+}
+
+.greet p span {
+  font-size: 56px;
+  font-weight: 800;
+  color: #b50909;
+  text-shadow: 0 0 12px #570404, 0 0 20px rgba(26, 2, 0, 0.7);
+}
+
+.greet p {
+  margin: 6px 0;
+  color: #ffd2d2;
+  font-size: 20px;
+  letter-spacing: 0.5px;
+  text-shadow: 0 0 4px rgba(214, 60, 60, 0.5);
+}
+
+/* Search Bar */
+.search-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+}
+
+.search-bar {
+  width: 100%;
+  max-width: 700px;
+  padding: 16px 24px;
+  border-radius: 30px;
+  border: none;
+  background: #1a0a0a;
+  color: #f8bebe;
+  font-size: 18px;
+  box-shadow: 0 0 15px rgba(214, 60, 60, 0.5);
+  transition: all 0.3s ease;
+}
+
+.search-bar::placeholder {
+  color: #d97f7f;
+  font-style: italic;
+}
+
+.search-bar:focus {
+  outline: none;
+  box-shadow: 0 0 25px rgba(85, 8, 2, 0.8);
+  background: #2a0f0f;
+  color: #fff;
+}
+
+/* Cards Section */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+/* Individual Card */
+.card {
+  background: linear-gradient(145deg, #2a0f0f, #1f0a0a);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(214, 60, 60, 0.4);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(129, 18, 10, 0.6);
+}
+
+.card-img img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  border: 2px solid #880a0a;
+  box-shadow: 0 0 10px rgba(119, 7, 7, 0.6);
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #7f0b0b;
+  margin-bottom: 10px;
+  text-shadow: 0 0 6px #670707;
+}
+
+.card-desc {
+  font-size: 15px;
+  color: #ffd2d2;
+  line-height: 1.5;
+  letter-spacing: 0.3px;
+}
+
+/* Scrollbar */
+.main::-webkit-scrollbar {
+  width: 8px;
+}
+
+.main::-webkit-scrollbar-thumb {
+  background: rgba(128, 11, 3, 0.5);
+  border-radius: 10px;
+}
+
+.main::-webkit-scrollbar-track {
+  background: rgba(0,0,0,0.1);
+}

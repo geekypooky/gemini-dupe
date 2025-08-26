@@ -1,0 +1,204 @@
+/* Sidebar container */
+.sidebar {
+  width: 260px;
+  height: 100vh;
+  background: linear-gradient(180deg, #0c0c0c 0%, #1f0a0a 100%);
+  color: #d63c3c; /* muted Targaryen red */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  font-family: 'Cinzel', serif;
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.7);
+  border-right: 1px solid rgba(255, 68, 54, 0.2);
+}
+
+/* Top section */
+.top {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Large profile / house sigil icon */
+.top > .flag {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #b83636; /* subtle red border */
+  box-shadow: 0 0 8px rgba(214, 60, 60, 0.5); /* soft glow */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top > .flag:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(214, 60, 60, 0.7);
+}
+
+/* New chat button */
+.newchat {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 16px;
+  background-color: #1a0a0a;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.newchat:hover {
+  background: linear-gradient(90deg, #a81616, #d63c3c);
+  transform: scale(1.02);
+  box-shadow: 0 0 8px rgba(214, 60, 60, 0.5);
+}
+
+.newchat .flag {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #b83636;
+}
+
+.newchat p {
+  margin: 0;
+  font-weight: 600;
+  font-size: 14px;
+  color: #fff;
+  text-shadow: 0 0 3px rgba(214, 60, 60, 0.7);
+}
+
+/* Recent section */
+.recent-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b85050;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.recent .entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.recent .entry:hover {
+  background: linear-gradient(90deg, #a81616, #d63c3c);
+  box-shadow: 0 0 6px rgba(214, 60, 60, 0.5);
+}
+
+.recent .entry .flag {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #b83636;
+}
+
+.recent .entry p {
+  margin: 0;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 500;
+}
+
+/* Bottom section */
+.bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bottom-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  background-color: #1a0a0a;
+  transition: all 0.2s ease;
+}
+
+.bottom-item:hover {
+  background: linear-gradient(90deg, #a81616, #d63c3c);
+  box-shadow: 0 0 6px rgba(214, 60, 60, 0.5);
+  transform: scale(1.02);
+}
+
+.bottom-item .flag {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #b83636;
+}
+
+.bottom-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #fff;
+  font-weight: 500;
+  text-shadow: 0 0 2px rgba(214, 60, 60, 0.5);
+}
+
+/* Optional: scrollable recent section */
+.recent {
+  max-height: 250px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.sidebar {
+  position: relative;
+  height: 100vh;
+  background: linear-gradient(180deg, #0c0c0c 0%, #1f0a0a 100%);
+  color: #d63c3c;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  font-family: 'Cinzel', serif;
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.7);
+  border-right: 1px solid rgba(255, 68, 54, 0.2);
+  transition: width 0.3s ease;
+  overflow: hidden;
+}
+
+.sidebar.collapsed {
+  width: 80px; /* only icons */
+}
+
+.sidebar.extended {
+  width: 260px; /* full width */
+}
+
+/* Make icons centered in collapsed state */
+.newchat, .bottom-item, .recent .entry {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flag {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #b83636;
+  transition: all 0.2s ease;
+}
+
+/* Hide labels by default */
+.newchat p, .bottom-item p, .recent-title, .recent .entry p {
+  transition: opacity 0.2s ease;
+}
+
+/* Fire or glow effect can remain the same */
